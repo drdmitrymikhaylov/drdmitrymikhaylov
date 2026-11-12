@@ -89,3 +89,24 @@ Every repository is archived with a citable DOI. The DOI below always resolves t
 - ResearchGate — https://www.researchgate.net/profile/Dmitry-Mikhaylov-9
 - Scopus — https://www.scopus.com/authid/detail.uri?authorId=56203422600
 - OpenAlex — https://openalex.org/A5063625880
+  
+## Writing
+
+I write about physics-informed machine learning: where physical constraints make a neural network work, where they do not, and what breaks in between. These are field notes from deployments — acoustics, remote sensing, geophysical inverse problems, biosignal validity — rather than method papers.
+
+The recurring argument is that a model which fits data without obeying the governing equations will be right on the test split and useless in the field. Physics-informed neural networks are one answer to that, and solving inverse problems — recovering a field or a source you cannot measure directly, from sparse and noisy observations — is where they earn their cost. The failure modes matter as much as the successes, which is why several of the pieces below are about things that did not work.
+
+- [A Ghost Town Is a Geological Signal. So Is a Standing Stone.](https://dmitrymikhaylov.substack.com/p/a-ghost-town-is-a-geological-signal) — abandoned settlements and megaliths as geophysical field data
+- [AI and an Oyster: The Best Water Sensor We Will Ever Deploy](https://dmitrymikhaylov.substack.com/p/ai-and-an-oyster-the-best-water-sensor) — biological sensing versus instrumented water-quality monitoring
+- [Can AI Hear a Hippo Before It Kills You?](https://dmitrymikhaylov.substack.com/p/can-ai-hear-a-hippo-before-it-kills) — underwater acoustic early warning, and its detection limits
+- [How I Visited Socotra and Started Worrying About AI's Power Bill](https://dmitrymikhaylov.substack.com/p/how-i-visited-socotra-and-started) — the energy cost of inference, seen from an off-grid island
+- [I Put Wires in a Mushroom](https://dmitrymikhaylov.substack.com/p/i-put-wires-in-a-mushroom) — fungal electrophysiology and what counts as a signal
+- [A Data Centre in Orbit](https://dmitrymikhaylov.substack.com/p/a-data-centre-in-orbit) — thermal and power constraints on orbital compute
+- [I Once Built an AI That Listened to Crickets](https://dmitrymikhaylov.substack.com/p/i-once-built-an-ai-that-listened) — acoustic monitoring, and session-holdout versus random-split evaluation
+- [Teaching a Model to Scare an Elephant](https://dmitrymikhaylov.substack.com/p/teaching-a-model-to-scare-an-elephant) — human–wildlife conflict mitigation from bioacoustics
+- [Can Fish Predict Earthquakes?](https://dmitrymikhaylov.substack.com/p/can-fish-predict-earthquakes) — precursor claims, and how to test one honestly
+- [A Loss Teaches the Model More Than a Win](https://dmitrymikhaylov.substack.com/p/a-loss-teaches-the-model-more-than) — why negative results carry the information
+- [AI Is Learning to Read a Grape](https://dmitrymikhaylov.substack.com/p/ai-is-learning-to-read-a-grape) — spectral sensing in agriculture
+- [Sound-isolating speech masks for talking to AI](https://dmitrymikhaylov.substack.com/p/sound-isolating-speech-masks-for) — acoustic isolation for speech interfaces
+
+Full archive: [dmitrymikhaylov.substack.com](https://dmitrymikhaylov.substack.com/archive)
