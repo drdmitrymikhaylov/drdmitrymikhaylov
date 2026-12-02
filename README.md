@@ -1,4 +1,4 @@
-# Dmitry Mikhaylov
+# Prof.Dr. Dmitry Mikhaylov
 
 **Physical & Biophysical AI Scientist · Professor · UN AI Research Expert**  
 Abu Dhabi, UAE
