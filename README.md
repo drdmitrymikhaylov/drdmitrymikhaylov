@@ -1,11 +1,15 @@
-# Prof. Dr. Dmitry Mikhaylov
+# Dmitry Mikhaylov
 
-**Physics AI Scientist · Professor · UN AI Research Expert**
+**Physical & Biophysical AI Scientist · Professor · UN AI Research Expert**  
 Abu Dhabi, UAE
 
-I build physics-informed AI systems that get deployed — not benchmarked and abandoned.
-My work puts the governing equations inside the network: five families of physics-informed
-models, built around sound, light, brain signals, continuum flow and the chemistry of the cell.
+My research focuses on building a new generation of AI by addressing two challenges: finding **fundamentally new sources of training data** and improving prediction accuracy while reducing the energy models need to run.
+
+**Biophysics research expands what AI can observe.** Living organisms respond to signals that human senses and conventional sensors can miss. Recording those responses continuously opens up new ways to gather training data at scale.
+
+**Physics narrows what AI has to learn.** My research explores how physical constraints can improve accuracy and reduce hallucinations by ruling out predictions that violate known laws. The goal is a smaller model that can run directly on edge devices and use less energy per prediction.
+
+Together, these approaches help the next generation of AI run efficiently in practical applications, from industrial process control to environmental monitoring and precision agriculture.
 
 ---
 
