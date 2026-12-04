@@ -1,6 +1,6 @@
 # Prof.Dr. Dmitry Mikhaylov
 
-**Physical & Biophysical AI Scientist · Professor · UN AI Research Expert**  
+**Physics & Biophysics AI Scientist · Professor · UN AI Research Expert**  
 Abu Dhabi, UAE
 
 My research focuses on building a new generation of AI by addressing two challenges: finding **fundamentally new sources of training data** and improving prediction accuracy while reducing the energy models need to run.
